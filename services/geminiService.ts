@@ -3,7 +3,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import { Evidence, TimelineEvent } from "../types";
 
 // Initialize a single instance of GoogleGenAI
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const ai = new GoogleGenAI({ apiKey: "AIzaSyBgSHPhMkEwyzDsPPq5k4MyUcKNxA-xcRY "});
 
 export const geminiService = {
   // Analyzes threat telemetry and returns assessment
